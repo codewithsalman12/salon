@@ -1,0 +1,39 @@
+{
+  "name": "luxury-salon-management-system",
+  "version": "1.0.0",
+  "description": "A comprehensive PHP & MySQL based salon management system with public website and role-based dashboard",
+  "main": "index.php",
+  "scripts": {
+    "dev": "echo 'Starting development server...'",
+    "build": "echo 'Building assets...'",
+    "test": "echo 'Running tests...'",
+    "lint": "echo 'Linting code...'"
+  },
+  "keywords": [
+    "salon",
+    "management",
+    "php",
+    "mysql",
+    "dashboard",
+    "booking",
+    "beauty"
+  ],
+  "author": "Luxury Salon Team",
+  "license": "Proprietary",
+  "devDependencies": {
+    "autoprefixer": "^10.4.0",
+    "cssnano": "^5.0.0",
+    "postcss": "^8.4.0",
+    "postcss-cli": "^9.0.0",
+    "sass": "^1.43.0"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
